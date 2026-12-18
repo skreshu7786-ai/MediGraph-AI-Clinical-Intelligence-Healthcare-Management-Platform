@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "uci_heart": "uci_cleveland_open_url",
+    "pima_diabetes": "pima_indians_open_url",
+    "synthetic_longitudinal": "deterministic_synthea_style_seed_42"
+  },
+  "row_counts": {
+    "uci_heart": 303,
+    "pima_diabetes": 768,
+    "synthetic_visits": 4758,
+    "synthetic_patients": 800,
+    "cardiovascular_cohort": 5061,
+    "diabetes_cohort": 5526
+  },
+  "checksums_sha256": {
+    "synthea_longitudinal_visits.csv": "852be22be0ee31f785836673b36fa0aee40a0befbe03a57946b471ffe48f1ac5",
+    "cardiovascular_cohort.csv": "9b98c5c8904698b3028ba1f868e08b8f456a9c40df8cdc7e678121c007680a0d",
+    "diabetes_cohort.csv": "8006baf1f0f231f48ee583b54d369fb20c8db0b259f199ec38cef06300eaa8c2"
+  }
+}

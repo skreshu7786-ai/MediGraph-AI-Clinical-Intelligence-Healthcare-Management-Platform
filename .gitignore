@@ -1,0 +1,11 @@
+.env
+*.db
+*.sqlite
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+models/*.joblib
+data/raw/*.csv
+data/processed/*.csv
+data/synthetic/*.csv

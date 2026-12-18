@@ -1,0 +1,605 @@
+{
+  "generated_at": "2026-12-16T08:28:00.804354+00:00",
+  "disclaimer": "Decision support only. Not a diagnosis. A clinician makes the final decision.",
+  "models": {
+    "cardiovascular": {
+      "disease": "cardiovascular",
+      "model_version": "cardiovascular-xgb-v1.0",
+      "trained_at": "2026-12-16T08:28:00.132767+00:00",
+      "splits": {
+        "train_rows": 3027,
+        "calibration_rows": 1005,
+        "test_rows": 1029,
+        "test_positive_rate": 0.2517
+      },
+      "metrics": {
+        "auroc": 0.8254,
+        "auprc": 0.6213,
+        "recall": 0.6873,
+        "sensitivity": 0.6873,
+        "specificity": 0.8065,
+        "precision": 0.5443,
+        "f1": 0.6075,
+        "brier_score": 0.1377,
+        "calibration_ece": 0.0215,
+        "conformal_target_coverage": 0.9,
+        "conformal_empirical_coverage": 0.9028,
+        "confusion_matrix": {
+          "labels": [
+            "Low/Negative (0)",
+            "Elevated/Positive (1)"
+          ],
+          "matrix": [
+            [
+              621,
+              149
+            ],
+            [
+              81,
+              178
+            ]
+          ]
+        },
+        "calibration_curve": [
+          {
+            "mean_predicted": 0.0616,
+            "fraction_positive": 0.0673
+          },
+          {
+            "mean_predicted": 0.1796,
+            "fraction_positive": 0.2134
+          },
+          {
+            "mean_predicted": 0.3044,
+            "fraction_positive": 0.3333
+          },
+          {
+            "mean_predicted": 0.4372,
+            "fraction_positive": 0.3974
+          },
+          {
+            "mean_predicted": 0.5735,
+            "fraction_positive": 0.4394
+          },
+          {
+            "mean_predicted": 0.6898,
+            "fraction_positive": 0.7262
+          },
+          {
+            "mean_predicted": 0.7829,
+            "fraction_positive": 0.7708
+          }
+        ]
+      },
+      "fairness": {
+        "threshold": 0.3,
+        "by_sex": {
+          "overall": {
+            "recall": 0.6873,
+            "specificity": 0.8065,
+            "false_negative_rate": 0.3127,
+            "false_positive_rate": 0.1935,
+            "precision": 0.5443,
+            "selection_rate": 0.3178
+          },
+          "overall_calibration_ece": 0.0215,
+          "by_group": {
+            "Female": {
+              "count": 544,
+              "positive_count": 123,
+              "negative_count": 421,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.2261,
+              "sensitivity": 0.7073,
+              "recall": 0.7073,
+              "specificity": 0.8124,
+              "false_negative_rate": 0.2927,
+              "false_positive_rate": 0.1876,
+              "precision": 0.5241,
+              "selection_rate": 0.3051,
+              "calibration_ece": 0.0272,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.6216,
+                  "upper": 0.7805
+                },
+                "specificity": {
+                  "lower": 0.7723,
+                  "upper": 0.8468
+                },
+                "false_negative_rate": {
+                  "lower": 0.2195,
+                  "upper": 0.3784
+                },
+                "false_positive_rate": {
+                  "lower": 0.1532,
+                  "upper": 0.2277
+                }
+              }
+            },
+            "Male": {
+              "count": 485,
+              "positive_count": 136,
+              "negative_count": 349,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.2804,
+              "sensitivity": 0.6691,
+              "recall": 0.6691,
+              "specificity": 0.7994,
+              "false_negative_rate": 0.3309,
+              "false_positive_rate": 0.2006,
+              "precision": 0.5652,
+              "selection_rate": 0.332,
+              "calibration_ece": 0.0368,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.5863,
+                  "upper": 0.7426
+                },
+                "specificity": {
+                  "lower": 0.7543,
+                  "upper": 0.8381
+                },
+                "false_negative_rate": {
+                  "lower": 0.2574,
+                  "upper": 0.4137
+                },
+                "false_positive_rate": {
+                  "lower": 0.1619,
+                  "upper": 0.2457
+                }
+              }
+            }
+          },
+          "max_difference": {
+            "recall": 0.0382,
+            "specificity": 0.0129,
+            "false_negative_rate": 0.0382,
+            "false_positive_rate": 0.0129,
+            "precision": 0.0411,
+            "selection_rate": 0.0268
+          },
+          "min_max_ratio": {
+            "recall": 0.946,
+            "specificity": 0.9841,
+            "false_negative_rate": 0.8846,
+            "false_positive_rate": 0.9356,
+            "precision": 0.9272,
+            "selection_rate": 0.9192
+          }
+        },
+        "by_age_band": {
+          "overall": {
+            "recall": 0.6873,
+            "specificity": 0.8065,
+            "false_negative_rate": 0.3127,
+            "false_positive_rate": 0.1935,
+            "precision": 0.5443,
+            "selection_rate": 0.3178
+          },
+          "overall_calibration_ece": 0.0215,
+          "by_group": {
+            "45-64": {
+              "count": 469,
+              "positive_count": 132,
+              "negative_count": 337,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.2814,
+              "sensitivity": 0.697,
+              "recall": 0.697,
+              "specificity": 0.7864,
+              "false_negative_rate": 0.303,
+              "false_positive_rate": 0.2136,
+              "precision": 0.561,
+              "selection_rate": 0.3497,
+              "calibration_ece": 0.0394,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.6139,
+                  "upper": 0.7689
+                },
+                "specificity": {
+                  "lower": 0.7395,
+                  "upper": 0.8268
+                },
+                "false_negative_rate": {
+                  "lower": 0.2311,
+                  "upper": 0.3861
+                },
+                "false_positive_rate": {
+                  "lower": 0.1732,
+                  "upper": 0.2605
+                }
+              }
+            },
+            "65+": {
+              "count": 205,
+              "positive_count": 95,
+              "negative_count": 110,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.4634,
+              "sensitivity": 0.8211,
+              "recall": 0.8211,
+              "specificity": 0.4,
+              "false_negative_rate": 0.1789,
+              "false_positive_rate": 0.6,
+              "precision": 0.5417,
+              "selection_rate": 0.7024,
+              "calibration_ece": 0.0714,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.732,
+                  "upper": 0.8852
+                },
+                "specificity": {
+                  "lower": 0.3133,
+                  "upper": 0.4934
+                },
+                "false_negative_rate": {
+                  "lower": 0.1148,
+                  "upper": 0.268
+                },
+                "false_positive_rate": {
+                  "lower": 0.5066,
+                  "upper": 0.6867
+                }
+              }
+            },
+            "<45": {
+              "count": 355,
+              "positive_count": 32,
+              "negative_count": 323,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.0901,
+              "sensitivity": 0.25,
+              "recall": 0.25,
+              "specificity": 0.9659,
+              "false_negative_rate": 0.75,
+              "false_positive_rate": 0.0341,
+              "precision": 0.4211,
+              "selection_rate": 0.0535,
+              "calibration_ece": 0.0229,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.1325,
+                  "upper": 0.4211
+                },
+                "specificity": {
+                  "lower": 0.9401,
+                  "upper": 0.9809
+                },
+                "false_negative_rate": {
+                  "lower": 0.5789,
+                  "upper": 0.8675
+                },
+                "false_positive_rate": {
+                  "lower": 0.0191,
+                  "upper": 0.0599
+                }
+              }
+            }
+          },
+          "max_difference": {
+            "recall": 0.5711,
+            "specificity": 0.5659,
+            "false_negative_rate": 0.5711,
+            "false_positive_rate": 0.5659,
+            "precision": 0.1399,
+            "selection_rate": 0.6489
+          },
+          "min_max_ratio": {
+            "recall": 0.3045,
+            "specificity": 0.4141,
+            "false_negative_rate": 0.2386,
+            "false_positive_rate": 0.0568,
+            "precision": 0.7506,
+            "selection_rate": 0.0762
+          }
+        },
+        "fairness_alerts": [
+          "False-negative rate gap across age bands is 57.11% (>10% review threshold).",
+          "False-positive rate gap across age bands is 56.59% (>10% review threshold)."
+        ],
+        "small_sample_warnings": [],
+        "bias_disclaimer": "Subgroup fairness metrics describe error parity on the evaluated dataset only and do not establish absence of clinical or systemic bias."
+      }
+    },
+    "diabetes": {
+      "disease": "diabetes",
+      "model_version": "diabetes-xgb-v1.0",
+      "trained_at": "2026-12-16T08:28:00.792479+00:00",
+      "splits": {
+        "train_rows": 3239,
+        "calibration_rows": 1198,
+        "test_rows": 1089,
+        "test_positive_rate": 0.1552
+      },
+      "metrics": {
+        "auroc": 0.8771,
+        "auprc": 0.6,
+        "recall": 0.5917,
+        "sensitivity": 0.5917,
+        "specificity": 0.8989,
+        "precision": 0.5181,
+        "f1": 0.5525,
+        "brier_score": 0.0913,
+        "calibration_ece": 0.0159,
+        "conformal_target_coverage": 0.9,
+        "conformal_empirical_coverage": 0.8797,
+        "confusion_matrix": {
+          "labels": [
+            "Low/Negative (0)",
+            "Elevated/Positive (1)"
+          ],
+          "matrix": [
+            [
+              827,
+              93
+            ],
+            [
+              69,
+              100
+            ]
+          ]
+        },
+        "calibration_curve": [
+          {
+            "mean_predicted": 0.0416,
+            "fraction_positive": 0.0468
+          },
+          {
+            "mean_predicted": 0.1763,
+            "fraction_positive": 0.2234
+          },
+          {
+            "mean_predicted": 0.3132,
+            "fraction_positive": 0.3239
+          },
+          {
+            "mean_predicted": 0.4428,
+            "fraction_positive": 0.4262
+          },
+          {
+            "mean_predicted": 0.5568,
+            "fraction_positive": 0.5814
+          },
+          {
+            "mean_predicted": 0.678,
+            "fraction_positive": 0.76
+          }
+        ]
+      },
+      "fairness": {
+        "threshold": 0.3,
+        "by_sex": {
+          "overall": {
+            "recall": 0.5917,
+            "specificity": 0.8989,
+            "false_negative_rate": 0.4083,
+            "false_positive_rate": 0.1011,
+            "precision": 0.5181,
+            "selection_rate": 0.1772
+          },
+          "overall_calibration_ece": 0.0159,
+          "by_group": {
+            "Female": {
+              "count": 624,
+              "positive_count": 112,
+              "negative_count": 512,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.1795,
+              "sensitivity": 0.5982,
+              "recall": 0.5982,
+              "specificity": 0.8711,
+              "false_negative_rate": 0.4018,
+              "false_positive_rate": 0.1289,
+              "precision": 0.5038,
+              "selection_rate": 0.2131,
+              "calibration_ece": 0.0275,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.5056,
+                  "upper": 0.6843
+                },
+                "specificity": {
+                  "lower": 0.8393,
+                  "upper": 0.8974
+                },
+                "false_negative_rate": {
+                  "lower": 0.3157,
+                  "upper": 0.4944
+                },
+                "false_positive_rate": {
+                  "lower": 0.1026,
+                  "upper": 0.1607
+                }
+              }
+            },
+            "Male": {
+              "count": 465,
+              "positive_count": 57,
+              "negative_count": 408,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.1226,
+              "sensitivity": 0.5789,
+              "recall": 0.5789,
+              "specificity": 0.9338,
+              "false_negative_rate": 0.4211,
+              "false_positive_rate": 0.0662,
+              "precision": 0.55,
+              "selection_rate": 0.129,
+              "calibration_ece": 0.0139,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.4498,
+                  "upper": 0.6981
+                },
+                "specificity": {
+                  "lower": 0.9054,
+                  "upper": 0.9541
+                },
+                "false_negative_rate": {
+                  "lower": 0.3019,
+                  "upper": 0.5502
+                },
+                "false_positive_rate": {
+                  "lower": 0.0459,
+                  "upper": 0.0946
+                }
+              }
+            }
+          },
+          "max_difference": {
+            "recall": 0.0193,
+            "specificity": 0.0627,
+            "false_negative_rate": 0.0193,
+            "false_positive_rate": 0.0627,
+            "precision": 0.0462,
+            "selection_rate": 0.0841
+          },
+          "min_max_ratio": {
+            "recall": 0.9678,
+            "specificity": 0.9328,
+            "false_negative_rate": 0.9542,
+            "false_positive_rate": 0.5134,
+            "precision": 0.9159,
+            "selection_rate": 0.6054
+          }
+        },
+        "by_age_band": {
+          "overall": {
+            "recall": 0.5917,
+            "specificity": 0.8989,
+            "false_negative_rate": 0.4083,
+            "false_positive_rate": 0.1011,
+            "precision": 0.5181,
+            "selection_rate": 0.1772
+          },
+          "overall_calibration_ece": 0.0159,
+          "by_group": {
+            "45-64": {
+              "count": 549,
+              "positive_count": 87,
+              "negative_count": 462,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.1585,
+              "sensitivity": 0.5632,
+              "recall": 0.5632,
+              "specificity": 0.8939,
+              "false_negative_rate": 0.4368,
+              "false_positive_rate": 0.1061,
+              "precision": 0.5,
+              "selection_rate": 0.1785,
+              "calibration_ece": 0.0224,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.4585,
+                  "upper": 0.6626
+                },
+                "specificity": {
+                  "lower": 0.8625,
+                  "upper": 0.9188
+                },
+                "false_negative_rate": {
+                  "lower": 0.3374,
+                  "upper": 0.5415
+                },
+                "false_positive_rate": {
+                  "lower": 0.0812,
+                  "upper": 0.1375
+                }
+              }
+            },
+            "65+": {
+              "count": 151,
+              "positive_count": 20,
+              "negative_count": 131,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.1325,
+              "sensitivity": 0.45,
+              "recall": 0.45,
+              "specificity": 0.9008,
+              "false_negative_rate": 0.55,
+              "false_positive_rate": 0.0992,
+              "precision": 0.4091,
+              "selection_rate": 0.1457,
+              "calibration_ece": 0.0153,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.2582,
+                  "upper": 0.6579
+                },
+                "specificity": {
+                  "lower": 0.8376,
+                  "upper": 0.9411
+                },
+                "false_negative_rate": {
+                  "lower": 0.3421,
+                  "upper": 0.7418
+                },
+                "false_positive_rate": {
+                  "lower": 0.0589,
+                  "upper": 0.1624
+                }
+              }
+            },
+            "<45": {
+              "count": 389,
+              "positive_count": 62,
+              "negative_count": 327,
+              "small_sample_warning": false,
+              "positive_prevalence": 0.1594,
+              "sensitivity": 0.6774,
+              "recall": 0.6774,
+              "specificity": 0.9052,
+              "false_negative_rate": 0.3226,
+              "false_positive_rate": 0.0948,
+              "precision": 0.5753,
+              "selection_rate": 0.1877,
+              "calibration_ece": 0.0139,
+              "confidence_intervals_95": {
+                "sensitivity": {
+                  "lower": 0.5537,
+                  "upper": 0.7805
+                },
+                "specificity": {
+                  "lower": 0.8686,
+                  "upper": 0.9324
+                },
+                "false_negative_rate": {
+                  "lower": 0.2195,
+                  "upper": 0.4463
+                },
+                "false_positive_rate": {
+                  "lower": 0.0676,
+                  "upper": 0.1314
+                }
+              }
+            }
+          },
+          "max_difference": {
+            "recall": 0.2274,
+            "specificity": 0.0113,
+            "false_negative_rate": 0.2274,
+            "false_positive_rate": 0.0113,
+            "precision": 0.1663,
+            "selection_rate": 0.042
+          },
+          "min_max_ratio": {
+            "recall": 0.6643,
+            "specificity": 0.9876,
+            "false_negative_rate": 0.5865,
+            "false_positive_rate": 0.8938,
+            "precision": 0.711,
+            "selection_rate": 0.7764
+          }
+        },
+        "fairness_alerts": [
+          "False-negative rate gap across age bands is 22.74% (>10% review threshold)."
+        ],
+        "small_sample_warnings": [],
+        "bias_disclaimer": "Subgroup fairness metrics describe error parity on the evaluated dataset only and do not establish absence of clinical or systemic bias."
+      }
+    }
+  }
+}
