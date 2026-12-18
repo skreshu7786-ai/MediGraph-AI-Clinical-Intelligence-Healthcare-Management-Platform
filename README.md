@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MediGraph AI – Clinical Intelligence & Healthcare Management Platform
 
 > **Clinical Safety Notice:** *Decision support only. Not a diagnosis. A clinician makes the final decision. MediGraph AI never independently diagnoses patients, prescribes medications, or replaces qualified clinical judgment.*
@@ -148,3 +149,7 @@ Canonical versioned routes live under `/api/v1/`:
 - **ABDM Integration:** Live ABDM sandbox/production API integration is not included; HL7 FHIR R4 resource export endpoints are provided for interoperability preparation.
 - **File Malware Scanning:** Document uploads enforce extension allowlists, MIME checks, size caps, PDF header checks, and executable/script magic-byte rejection; enterprise deployments should pair this with an external ClamAV or cloud AV scanner.
 - **OCR:** Automated OCR extraction is not enabled; documents are stored securely for clinician review and download.
+=======
+# MediGraph-AI-Clinical-Intelligence-Healthcare-Management-Platform
+MediGraph AI – Clinical Intelligence &amp; Healthcare Management Platform
+>>>>>>> 9d1ecbe44d082b4a4899e60c5f02e2cba486b3a4
